@@ -33,16 +33,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut   | Commits (hash courts)          |
-| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | -------- | ------------------------------ |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Mihaja                | IA                | Fait     |                                |
-| 1     | Table `categorie`, menu issu de la base                           | Njaka                 | IA                | En cours | ajout de shop.sb et schema.sql |
-| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |          |                                |
-| 3     | Fiche produit                                                     |                       |                   |          |                                |
-| 4     | Backoffice : ajout et liste                                       |                       |                   |          |                                |
-| 5     | Backoffice : modification                                         |                       |                   |          |                                |
-| 6     | Backoffice : suppression, photos multiples                        |                       |                   |          |                                |
-| 7     | CRUD catégorie, validations                                       |                       |                   |          |                                |
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts)          |
+| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | ------------------------------ |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Mihaja                | IA                | Fait   |                                |
+| 1     | Table `categorie`, menu issu de la base                           | Njaka                 |                   | Fait   | ajout de shop.sb et schema.sql |
+| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |        |                                |
+| 3     | Fiche produit                                                     |                       |                   |        |                                |
+| 4     | Backoffice : ajout et liste                                       |                       |                   |        |                                |
+| 5     | Backoffice : modification                                         |                       |                   |        |                                |
+| 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                                |
+| 7     | CRUD catégorie, validations                                       |                       |                   |        |                                |
 
 ---
 
@@ -50,12 +50,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date                 | Début | Fin   | Auteur     | Étape | Travail réalisé                                               | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
-| -------------------- | ----- | ----- | ---------- | ----- | ------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1     | Création de la  fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                             |
-|                      |       |       |            |       |                                                               |                                                                               |           |                                |
-|                      |       |       |            |       |                                                               |                                                                               |           |                                |
-|                      |       |       |            |       |                                                               |                                                                               |           |                                |
+| Date                 | Début  | Fin   | Auteur | Étape | Travail réalisé                                               | Fichiers touchés                                                            | Commit(s)                      | Résultat (OK, partiel, bloqué) |
+| -------------------- | ------ | ----- | ------ | ----- | ------------------------------------------------------------- | --------------------------------------------------------------------------- | ------------------------------ | ------------------------------ |
+| *Exemple* 15/12/2026 | 16:14  | 16:14 | Njaka  | 1     | creatipn de la base SQLite data/shop.db.                      |                                                                             | ajout de shop.sb et schema.sql | OK                             |
+| 15/12/2026           | 16:15: | 16:16 |        | 2     | creation de la table catégorie et insertion dans la base      | sql/schema.sql                                                              | ajout de shop.sb et schema.sql | OK                             |
+| 15/12/2026           | 16:20  | 16:25 |        | 3     | Création de la  fonction `liste_categories()`, menu en boucle | sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php | ajout de la fonction getAll()  | OK                             |
+| 15/12/2026           | 15;30  | 16:00 | Mihaja | 4     | mise en place technique                                       |                                                                             | init commit                    | OK                             |
 
 ---
 
