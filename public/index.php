@@ -2,7 +2,7 @@
 
 <?php
     require __DIR__ . '/../vendor/autoload.php';
-    require_once __DIR__ . '/../app/models/CategorieModel.php';
+    require __DIR__ . '/../app/models/categorie.php';
 
     Flight::set('flight.debug', true);
 
