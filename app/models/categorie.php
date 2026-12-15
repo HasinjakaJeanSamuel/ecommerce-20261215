@@ -3,7 +3,7 @@
 
 class CategorieModel
 {
-    public function getAll(): array
+    public function liste_categories(): array
     {
         $db = Flight::db();
 
