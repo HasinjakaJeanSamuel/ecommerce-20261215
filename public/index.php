@@ -1,5 +1,8 @@
+
+
 <?php
     require __DIR__ . '/../vendor/autoload.php';
+    require_once __DIR__ . '/../app/models/CategorieModel.php';
 
     Flight::set('flight.debug', true);
 
@@ -11,11 +14,20 @@
     });
 
     function page($vue, $donnees = []) {
-        $categories = [];
 
-        Flight::render('partials/header', ['categories' => $categories], 'header');
+        // Récupérer toutes les catégories
+        $categorieModel = new CategorieModel();
+        $categories = $categorieModel->getAll();
+
+        // Envoyer les catégories au header
+        Flight::render('partials/header', [
+            'categories' => $categories
+        ], 'header');
+
         Flight::render('partials/footer', [], 'footer');
+
         Flight::render($vue, $donnees, 'contenu');
+
         Flight::render('layout', $donnees);
     }
 
@@ -24,7 +36,6 @@
     });
 
     Flight::start();
-
 ?>
 
 <!DOCTYPE html>
