@@ -8,21 +8,22 @@
 
 ## 1. Identification
 
-| Champ | Valeur |
-|---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
-| Branche rendue | `main` |
-| Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Champ                                                   | Valeur                                                    |
+| ------------------------------------------------------- | --------------------------------------------------------- |
+| Promotion / groupe                                      | 19                                                        |
+| Date du TD                                              | 2026-12-15                                                |
+| Dépôt Git (URL)                                         | https://github.com/HasinjakaJeanSamuel/ecommerce-20261215 |
+| Branche rendue                                          | `main`                                                    |
+| Dernier commit rendu (hash)                             |                                                           |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/HasinjakaJeanSamuel/ecommerce-20261215 |
 
 ### Membres du groupe
 
-| N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
-|---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| N°  | Nom         | Prénom          | Numéro d'étudiant | E-mail                              | Identifiant Git (pseudo et e-mail des commits)                         |
+| --- | ----------- | --------------- | ----------------- | ----------------------------------- | ---------------------------------------------------------------------- |
+| 1   | ANDRIANAIVO | Mihaja Miarisoa | 4701              | mihajamiarisoaandrianaivo@gmail.com | mijahamiarisoaandrianaivo-coder et mihajamiarisoaandrianaivo@gmail.com |
+| 2   | HASINJAKA   | Jean Samuel     | 4795              | hasinjakaj@gmail.com                | HasinjakajeanSamuel et hasinjakaj@gmail.com                            |
+|     |             |                 |                   |                                     |                                                                        |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -32,16 +33,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
-|---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
-| 3 | Fiche produit | | | | |
-| 4 | Backoffice : ajout et liste | | | | |
-| 5 | Backoffice : modification | | | | |
-| 6 | Backoffice : suppression, photos multiples | | | | |
-| 7 | CRUD catégorie, validations | | | | |
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
+| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Mihaja                |                   | Fait   |                       |
+| 1     | Table `categorie`, menu issu de la base                           |                       |                   |        |                       |
+| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |        |                       |
+| 3     | Fiche produit                                                     |                       |                   |        |                       |
+| 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
+| 5     | Backoffice : modification                                         |                       |                   |        |                       |
+| 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                       |
+| 7     | CRUD catégorie, validations                                       |                       |                   |        |                       |
 
 ---
 
